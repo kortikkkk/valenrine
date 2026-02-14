@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine 💖</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="heartsCanvas"></canvas>
+
+<div class="container">
+
+    <div id="menu" class="card">
+        <h1>💌 Выбери своё имя</h1>
+        <div class="buttons">
+            <button onclick="startGame(1)">Виктория</button>
+            <button onclick="startGame(2)">Ксюша</button>
+            <button onclick="startGame(3)">Диша</button>
+            <button onclick="startGame(4)">Даша</button>
+            <button onclick="startGame(5)">Рома</button>
+            <button onclick="startGame(6)">Альбина</button>
+            <button onclick="startGame(7)">Миха</button>
+        </div>
+    </div>
+
+    <div id="game" class="card hidden"></div>
+
+</div>
+
+<div id="result" class="result hidden">
+    <div class="result-content">
+        <img id="resultImage" src="">
+        <h2>Ты прошёл испытание 💖</h2>
+        <button onclick="goBack()">Назад</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
